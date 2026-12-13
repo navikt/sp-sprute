@@ -1,5 +1,5 @@
 [versions]
-sykepengerGradlePlugins = "20261209.1504"
+sykepengerGradlePlugins = "20261213.0949"
 
 [libraries]
 flyway-postgresql = "org.flywaydb:flyway-database-postgresql:13.13.0"
@@ -10,4 +10,4 @@ postgresql = "org.postgresql:postgresql:42.7.15"
 rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026111908531795074794"
 
 [plugins]
-sykepenger-deployable = { id = "no.nav.sykepenger.deployable", version.ref = "sykepengerGradlePlugins" }
+sykepenger-deployable = { id = "no.nav.sykepenger.gradle-plugins.deployable", version.ref = "sykepengerGradlePlugins" }

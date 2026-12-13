@@ -5,6 +5,8 @@
 Sender ut meldinger på rapiden om begivenheter knyttet til tid og dato, slik at apper som trenger utføre regelmessige oppgaver kan 
 lese inn events fremfor å kjøre egne cronjobs.
 
+Imaget heter `sp-sprute` som repoet, men Nais-applikasjonen heter av historiske grunner `sprute` og ikke `sp-sprute`.
+
 ## Hva appen gjør
 
 Appen sender disse tidshendelsene på rapiden:
